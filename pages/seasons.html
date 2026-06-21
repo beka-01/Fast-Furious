@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fast & Furious - Сезоны</title>
+    <link rel="stylesheet" href="../all.css" />
+    <link rel="stylesheet" href="../style/seasons.css" />
+  </head>
+  <body>
+    <!-- ===== HEADER ===== -->
+    <header class="header" id="header">
+      <a href="index.html" class="logo">
+        <img
+          class="logo-img"
+          src="https://i.pinimg.com/736x/8d/cf/02/8dcf02439b22c5e2790bbbac1aa4ae4b.jpg"
+          alt="logo"
+        />
+      </a>
+
+      <nav class="nav">
+        <a href="../index.html" class="nav-link">Главная</a>
+        <a href="../pages/seasons.html" class="nav-link active">Сезоны</a>
+        <a href="../pages/actors.html" class="nav-link">Актёры</a>
+        <a href="../pages/cars.html" class="nav-link">Машины</a>
+        <!-- <a href="../pages/races.html" class="nav-link">Гонки</a> -->
+      </nav>
+
+      <button class="register-btn" title="Регистрация">
+        <svg viewBox="0 0 24 24">
+          <circle cx="12" cy="8" r="4" />
+          <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+        </svg>
+      </button>
+    </header>
+
+    <!-- ===== SECTION ===== -->
+    <section class="section" id="section">
+      <h1 class="section-title">Все сезоны Форсажа</h1>
+      <p class="section-subtitle">
+        От уличных гонок до мировых миссий — каждый фильм это новое
+        приключение.<br />
+        <span style="font-size: 14px; color: #888"
+          >Нажми на любую карточку, чтобы увеличить</span
+        >
+      </p>
+
+      <div class="content-grid" id="cardsGrid">
+        <!-- Класс pointer-cursor = курсор pointer + модалка -->
+        <div
+          class="content-card pointer-cursor"
+          data-video="https://www.youtube.com/embed/8QyEruRwNeo?si=-NMSwYW5rPFNIRnY"
+        >
+          <div class="card-icon photo-img">
+            <img
+              src="https://i.pinimg.com/736x/e5/76/aa/e576aa1aee367d17f01b60b81e6e7149.jpg"
+              alt="img-logo"
+            />
+          </div>
+          <div class="card-title">Форсаж 1 (2001)</div>
+          <div class="card-desc">
+            Начало легенды. Доминик Торетто и Брайан О'Коннер встречаются в мире
+            уличных гонок Лос-Анджелеса.
+          </div>
+          <span class="card-tag">#Начало</span>
+        </div>
+
+        <div class="content-card pointer-cursor" data-card="2">
+          <div class="card-icon photo-img">
+            <img
+              src="https://i.pinimg.com/736x/a2/8f/99/a28f99191abb7b98e7e8417c5d5e9759.jpg"
+              alt="img-logo"
+            />
+          </div>
+          <div class="card-title">Форсаж 2 (2003)</div>
+          <div class="card-desc">
+            Брайан и Роман Пирс объединяются для спецзадания во Флориде. Новые
+            машины, новые гонки.
+          </div>
+          <span class="card-tag">#Дуэт</span>
+        </div>
+
+        <div class="content-card pointer-cursor" data-card="3">
+          <div class="card-icon photo-img">
+            <img
+              src="https://i.pinimg.com/1200x/ed/aa/b3/edaab3e473fb7f0afcd321b9615712f4.jpg"
+              alt="img-logo"
+            />
+          </div>
+          <div class="card-title">Токийский дрифт (2006)</div>
+          <div class="card-desc">
+            Шон Босуэлл погружается в мир дрифта на улицах Токио. Культовый
+            фильм саги.
+          </div>
+          <span class="card-tag">#Drift</span>
+        </div>
+
+        <div class="content-card pointer-cursor" data-card="4">
+          <div class="card-icon photo-img">
+            <img
+              src="https://i.pinimg.com/1200x/06/5e/13/065e13aff4daceb2f53da35330979775.jpg"
+              alt="img-logo"
+            />
+          </div>
+          <div class="card-title">Форсаж 4 (2009)</div>
+          <div class="card-desc">
+            Доминик и Брайан снова вместе. Месть, скорость и возвращение
+            легендарной команды.
+          </div>
+          <span class="card-tag">#Возвращение</span>
+        </div>
+
+        <div class="content-card pointer-cursor" data-card="5">
+          <div class="card-icon photo-img">
+            <img
+              src="https://i.pinimg.com/736x/3f/a0/d2/3fa0d250bcb115fbea45f0eaaccfc146.jpg"
+              alt="img-logo"
+            />
+          </div>
+          <div class="card-title">Форсаж 5 (2011)</div>
+          <div class="card-desc">
+            Рио-де-Жанейро. Команда собирается для самого дерзкого ограбления в
+            истории.
+          </div>
+          <span class="card-tag">#Команда</span>
+        </div>
+
+        <div class="content-card pointer-cursor" data-card="6">
+          <div class="card-icon photo-img">
+            <img
+              src="https://i.pinimg.com/736x/ed/f7/52/edf7527b3059f80cfa0ed1c8cf6927d2.jpg"
+              alt="img-logo"
+            />
+          </div>
+          <div class="card-title">Форсаж 6 (2013)</div>
+          <div class="card-desc">
+            Агент Хоббс предлагает команде сделку: полное помилование в обмен на
+            помощь в поимке международного преступника Оуэна Шоу.
+          </div>
+          <span class="card-tag">#Сделка</span>
+        </div>
+        <div class="content-card pointer-cursor" data-card="7">
+          <div class="card-icon photo-img">
+            <img
+              src="https://i.pinimg.com/736x/75/1b/0b/751b0b77b4bcb189b7ea12ce1835cd3a.jpg"
+              alt="img-logo"
+            />
+          </div>
+          <div class="card-title">Форсаж 7 (2015)</div>
+          <div class="card-desc">
+            Эпическая битва с Деккардом Шоу. Посвящение Полу Уокеру и прощание с
+            легендой.
+          </div>
+          <span class="card-tag">#Память</span>
+        </div>
+        <div class="content-card pointer-cursor" data-card="8">
+          <div class="card-icon photo-img">
+            <img
+              src="https://i.pinimg.com/736x/bf/50/59/bf505908847e25febe8c45b1ed5762b1.jpg"
+              alt="img-logo"
+            />
+          </div>
+          <div class="card-title">Форсаж 8 (2017)</div>
+          <div class="card-desc">
+            Доминик Торетто предает свою семью и переходит на сторону
+            кибертеррористки по имени Сайферю
+          </div>
+          <span class="card-tag">#Предательство</span>
+        </div>
+        <div class="content-card pointer-cursor" data-card="9">
+          <div class="card-icon photo-img">
+            <img
+              src="https://i.pinimg.com/1200x/94/92/f2/9492f2db5c2b227fc363eee20f2cbbf1.jpg"
+              alt="img-logo"
+            />
+          </div>
+          <div class="card-title">Форсаж 9 (2021)</div>
+          <div class="card-desc">
+            Команда снова в сборе и сталкивается с новым врагом — Джейкобом,
+            младшим братом Дома, который таит на него обиду.
+          </div>
+          <span class="card-tag">#Брат</span>
+        </div>
+        <div class="content-card pointer-cursor" data-card="10">
+          <div class="card-icon photo-img">
+            <img
+              src="https://i.pinimg.com/1200x/28/9d/1c/289d1c9d198d9ace0ce39b8cf9b45b3a.jpg"
+              alt="img-logo"
+            />
+          </div>
+          <div class="card-title">Форсаж 10 (2023)</div>
+          <div class="card-desc">
+            Данте Рейес, сын наркобарона из пятой части, наконец, начинает свою
+            жестокую игру по уничтожению Доминика Торетто.
+          </div>
+          <span class="card-tag">#МестьРейеса </span>
+        </div>
+        <div class="content-card pointer-cursor" data-card="11">
+          <div class="card-icon">СКОРО</div>
+          <div class="card-title">Форсаж 11 (2028)</div>
+          <div class="card-desc">Пока не информации.</div>
+          <span class="card-tag">#Финал </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== МОДАЛЬНОЕ ОКНО ===== -->
+    <div class="modal-overlay" id="modalOverlay">
+      <div class="modal-card" id="modalCard">
+        <button class="modal-close-btn" id="modalCloseBtn">✕</button>
+        <div class="youtube" id="modalIcon">
+          <iframe
+            id="videoFrame"
+            src=""
+            title="YouTube"
+            loading="lazy"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <div class="card-title" id="modalTitle">Форсаж 1</div>
+        <div class="card-desc" id="modalDesc">Начало легенды...</div>
+        <span class="card-tag" id="modalTag">#Начало</span>
+      </div>
+    </div>
+
+    <div class="modal">
+      <div class="modal_dialog">
+        <div class="modal_content">
+          <form action="#">
+            <div class="modal_close">✕</div>
+            <div class="modal_title">Регистрация</div>
+            <label>
+              <input
+                required
+                placeholder="Ваше имя"
+                name="name"
+                type="text"
+                class="modal_input"
+              />
+            </label>
+            <label>
+              <input
+                required
+                placeholder="Ваше фамилия"
+                name="user-name"
+                class="modal_input"
+              />
+            </label>
+            <label>
+              <input
+                required
+                placeholder="Эл. почта"
+                name="email"
+                class="modal_input"
+              />
+            </label>
+            <button class="btn btn_dark btn_min">Готово</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer" id="footer">
+      <div class="footer-content">
+        <div class="footer-col">
+          <h4>О проекте</h4>
+          <p>Сделано студентом из Geeks.kg академии.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Быстрые ссылки</h4>
+          <a href="../pages/seasons.html">Все фильмы</a>
+          <a href="../pages/cars.html">Галерея авто</a>
+          <a href="../pages/actors.html">Актёры и роли</a>
+          <a href="../pages/races.html">Саундтреки</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Сезоны</h4>
+          <a href="../pages/seasons.html">Форсаж 1</a>
+          <a href="../pages/seasons.html">Форсаж 2</a>
+          <a href="../pages/seasons.html">Токийский дрифт</a>
+          <a href="../pages/seasons.html">Форсаж 4-10</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Автор есть в соцсетях</h4>
+          <div class="footer-social">
+            <a href="https://t.me/atambeeeek" title="Telegram"
+              ><img
+                class="tg"
+                src="../img/free-icon-telegram-2111646.png"
+                alt=""
+            /></a>
+          </div>
+          <p style="margin-top: 12px; font-size: 13px; color: #555">
+            Напишите автору хороший отзыв!
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ===== JS ===== -->
+    <script src="../all.js"></script>
+  </body>
+</html>

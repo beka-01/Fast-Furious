@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fast & Furious - Главная</title>
+    <link rel="stylesheet" href="./all.css" />
+    <link rel="stylesheet" href="./style/index.css" />
+  </head>
+  <body>
+    <!-- ===== HEADER ===== -->
+    <header class="header" id="header">
+      <a href="index.html" class="logo">
+        <img
+          class="logo-img"
+          src="https://i.pinimg.com/736x/8d/cf/02/8dcf02439b22c5e2790bbbac1aa4ae4b.jpg"
+          alt="logo"
+        />
+      </a>
+
+      <nav class="nav">
+        <a href="../index.html" class="nav-link active">Главная</a>
+        <a href="../pages/seasons.html" class="nav-link">Сезоны</a>
+        <a href="../pages/actors.html" class="nav-link">Актёры</a>
+        <a href="../pages/cars.html" class="nav-link">Машины</a>
+        <!-- <a href="../pages/races.html" class="nav-link">Гонки</a> -->
+      </nav>
+
+      <button class="register-btn" title="Регистрация">
+        <svg viewBox="0 0 24 24">
+          <circle cx="12" cy="8" r="4" />
+          <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+        </svg>
+      </button>
+    </header>
+
+    <!-- ===== SECTION ===== -->
+    <video id="video" autoplay muted loop playsinline>
+      <source src="./video/video_2026-06-20_07-59-44.mp4" type="video/mp4" />
+    </video>
+    <section class="section" id="section">
+      <h1 class="section-title">Добро пожаловать в мир скорости</h1>
+      <p class="section-subtitle">
+        Семья — это не просто слово. Это образ жизни на полном газу.
+      </p>
+
+      <div class="content-grid">
+        <!-- Класс default-cursor = курсор НЕ меняется (без модалки) -->
+        <div class="content-card default-cursor">
+          <div class="">
+            
+          </div>
+          <div class="card-title">Скорость без границ</div>
+          <div class="card-desc">
+            Каждая гонка — это битва характеров. Только здесь ты узнаешь, что
+            такое настоящий адреналин.
+          </div>
+          <span class="card-tag">#Turbo</span>
+        </div>
+
+        <div class="content-card default-cursor">
+          <div class="card-icon"></div>
+          <div class="card-title">Семья Доминика</div>
+          <div class="card-desc">
+            Торетто, Брайан, Летти и вся команда. Вместе они способны свернуть
+            горы и выиграть любую гонку.
+          </div>
+          <span class="card-tag">#Family</span>
+        </div>
+
+        <div class="content-card default-cursor">
+          <div class="card-icon"></div>
+          <div class="card-title">Легендарные авто</div>
+          <div class="card-desc">
+            Dodge Charger, Nissan Skyline, Toyota Supra — машины, которые стали
+            символами целой эпохи.
+          </div>
+          <span class="card-tag">#Cars</span>
+        </div>
+
+        <div class="content-card default-cursor">
+          <div class="card-icon"></div>
+          <div class="card-title">Токийский дрифт</div>
+          <div class="card-desc">
+            Узкие улочки, ночные огни и визг шин — культовая часть саги,
+            покорившая миллионы сердец.
+          </div>
+          <span class="card-tag">#Drift</span>
+        </div>
+
+        <div class="content-card default-cursor">
+          <div class="card-icon"></div>
+          <div class="card-title">Гонки за мечтой</div>
+          <div class="card-desc">
+            Каждый персонаж прошёл свой путь. От уличных гонок до мировых миссий
+            — всегда на пределе.
+          </div>
+          <span class="card-tag">#Legacy</span>
+        </div>
+
+        <div class="content-card default-cursor">
+          <div class="card-icon"></div>
+          <div class="card-title">Форсаж 10</div>
+          <div class="card-desc">
+            Новые враги, старые друзья и невероятные погони. Сага продолжается!
+            Готовься к новому витку.
+          </div>
+          <span class="card-tag">#NewEra</span>
+        </div>
+        <div class="content-card default-cursor">
+          <div class="card-icon"></div>
+          <div class="card-title">Форсаж 11</div>
+          <div class="card-desc">Выход 11 Форсажа к 2028 году.</div>
+          <span class="card-tag">#Final</span>
+        </div>
+      </div>
+    </section>
+    <div class="modal">
+      <div class="modal_dialog">
+        <div class="modal_content">
+          <form action="#">
+            <div class="modal_close">✕</div>
+            <div class="modal_title">Регистрация</div>
+            <label>
+              <input
+                required
+                placeholder="Ваше имя"
+                name="name"
+                type="text"
+                class="modal_input"
+              />
+            </label>
+            <label>
+              <input
+                required
+                placeholder="Ваше фамилия"
+                name="user-name"
+                class="modal_input"
+              />
+            </label>
+            <label>
+              <input
+                required
+                placeholder="Эл. почта"
+                name="email"
+                class="modal_input"
+              />
+            </label>
+            <button class="btn btn_dark btn_min">Готово</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer" id="footer">
+      <div class="footer-content">
+        <div class="footer-col">
+          <h4>О проекте</h4>
+          <p>Сделано студентом из Geeks.kg академии.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Быстрые ссылки</h4>
+          <a href="./pages/seasons.html">Все фильмы</a>
+          <a href="./pages/cars.html">Галерея авто</a>
+          <a href="./pages/actors.html">Актёры и роли</a>
+          <a href="./pages/races.html">Саундтреки</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Сезоны</h4>
+          <a href="./pages/seasons.html">Форсаж 1</a>
+          <a href="./pages/seasons.html">Форсаж 2</a>
+          <a href="./pages/seasons.html">Токийский дрифт</a>
+          <a href="./pages/seasons.html">Форсаж 4-10</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Автор есть в соцсетях</h4>
+          <div class="footer-social">
+            <a href="https://t.me/atambeeeek" title="Telegram"
+              ><img
+                class="tg"
+                src="./img/free-icon-telegram-2111646.png"
+                alt=""
+            /></a>
+          </div>
+          <p style="margin-top: 12px; font-size: 13px; color: #555">
+            Напишите автору хороший отзыв!
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ===== JS ===== -->
+    <script src="./all.js"></script>
+    <script src="./js/modal.js"></script>
+  </body>
+</html>

@@ -1,0 +1,26 @@
+.youtube {
+  width: 560px;
+  height: 350px;
+  z-index: 1;
+  position: relative;
+}
+.youtube iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+  border-radius: 16px;
+}
+.photo-img{
+    width: 235px;
+    height: 350px;
+    
+}
+.photo-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
